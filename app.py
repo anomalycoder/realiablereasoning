@@ -51,7 +51,7 @@ Problem:
 """
 
         response = client.models.generate_content(
-            model="gemini-3.5-flash",
+            model="gemini-flash-latest",
             contents=prompt,
             config=types.GenerateContentConfig(
                 temperature=0,
